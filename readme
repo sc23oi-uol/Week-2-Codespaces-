@@ -1,0 +1,4 @@
+BASE="HOME/git-sim"
+rm -rf "$BASE"
+mkdir -p "$BASE"
+cd "$BASE"
